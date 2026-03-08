@@ -36,3 +36,10 @@ class Parc:
 
     def nbr_places_libres(self):
         return self.capacite
+
+p1 = Parc(1, "Toronto", 3)
+
+v1 = Voiture("DZ15", "Mercedes", "Blanche")
+v2 = Voiture("DZ31", "BMW", "Noir")
+v3 = Voiture("DZ16", "Toyota", "Noir")
+v4 = Voiture("DZ35", "Audi", "Blanche")
