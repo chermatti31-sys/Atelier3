@@ -25,3 +25,11 @@ class Parc:
             self.liste_voitures.append(voiture)
             self.capacite -= 1
             print("Voiture ajoutée au parc")
+
+    def sortir_voiture(self, voiture):
+        if voiture not in self.liste_voitures:
+            print("La voiture n'est pas dans le parc")
+        else:
+            self.liste_voitures.remove(voiture)
+            self.capacite += 1
+            print("La voiture est sortie du parc")
