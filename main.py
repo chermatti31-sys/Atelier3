@@ -33,3 +33,6 @@ class Parc:
             self.liste_voitures.remove(voiture)
             self.capacite += 1
             print("La voiture est sortie du parc")
+
+    def nbr_places_libres(self):
+        return self.capacite
