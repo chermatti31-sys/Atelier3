@@ -43,3 +43,20 @@ v1 = Voiture("DZ15", "Mercedes", "Blanche")
 v2 = Voiture("DZ31", "BMW", "Noir")
 v3 = Voiture("DZ16", "Toyota", "Noir")
 v4 = Voiture("DZ35", "Audi", "Blanche")
+
+p1.entrer_voiture(v1)
+v1.afficher_informations()
+
+p1.entrer_voiture(v2)
+v2.afficher_informations()
+
+p1.entrer_voiture(v3)
+v3.afficher_informations()
+
+p1.entrer_voiture(v4)
+
+p1.sortir_voiture(v1)
+p1.sortir_voiture(v2)
+p1.sortir_voiture(v4)
+
+print("Nombre de places libres :", p1.nbr_places_libres())
