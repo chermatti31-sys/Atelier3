@@ -45,13 +45,13 @@ v3 = Voiture("DZ16", "Toyota", "Noir")
 v4 = Voiture("DZ35", "Audi", "Blanche")
 
 p1.entrer_voiture(v1)
-v1.afficher_informations()
+v1.afficherinformations()
 
 p1.entrer_voiture(v2)
-v2.afficher_informations()
+v2.afficherinformations()
 
 p1.entrer_voiture(v3)
-v3.afficher_informations()
+v3.afficherinformations()
 
 p1.entrer_voiture(v4)
 
