@@ -15,3 +15,13 @@ class Parc:
         self.adresse = adresse
         self.capacite = capacite
         self.liste_voitures = []
+
+    def entrer_voiture(self, voiture):
+        if voiture in self.liste_voitures:
+            print("La voiture est déjà dans le parc")
+        elif self.capacite == 0:
+            print("La capacité maximale du parc est atteinte")
+        else:
+            self.liste_voitures.append(voiture)
+            self.capacite -= 1
+            print("Voiture ajoutée au parc")
